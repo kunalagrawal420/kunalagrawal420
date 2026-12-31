@@ -1,7 +1,7 @@
 {
   "username": "kunalagrawal420",
-  "total": 90,
-  "current_streak": 6,
+  "total": 91,
+  "current_streak": 7,
   "longest_streak": 58,
   "days": [
     {
@@ -1841,6 +1841,11 @@
     },
     {
       "date": "2026-12-30",
+      "level": 2,
+      "count": 1
+    },
+    {
+      "date": "2026-12-31",
       "level": 0,
       "count": 0
     }
